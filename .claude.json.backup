@@ -19,7 +19,8 @@
     "tengu_thinkback": false,
     "tengu_tool_search_unsupported_models": [
       "haiku"
-    ]
+    ],
+    "tengu_ant_attribution_header_new": true
   },
   "userID": "20046aee8d34e9a4b6a021555efc009b37f8e79e7b5eebd04746b03b799e4272",
   "firstStartTime": "2026-02-04T13:10:54.145Z",
